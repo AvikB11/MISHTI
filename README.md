@@ -1,6 +1,6 @@
 # 🍮 Sweetness of Bengal 
 
-A small project to portray the sweetness of Bengal through its iconic *mishti* and sweetness
+A small project to portray the sweetness of Bengal through its iconic sweets
 
 ## 🍬 Sweets we all love
 
