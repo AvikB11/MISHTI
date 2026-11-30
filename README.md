@@ -2,7 +2,7 @@
 
 A small project to portray the sweetness of Bengal through its iconic sweets
 
-## 🍬 Sweets we all love
+## 🍬 Sweets we all love 💖
 
 - **Roshogolla** – soft chhana balls in light syrup
 - **Sandesh** – delicate cheese sweets, flavoured in endless ways
